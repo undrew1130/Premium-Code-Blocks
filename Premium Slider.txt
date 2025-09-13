@@ -1,0 +1,352 @@
+<div class="elementor-widget-container">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3-Tiered Shield Sticky Cards</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: #0a2332;
+      color: #fff;
+    }
+
+    .ciu-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 80px 20px;
+      position: relative;
+    }
+
+    .ciu-section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .ciu-section-header h1 {
+      font-size: 42px;
+      font-weight: 800;
+      margin: 0 0 20px;
+      line-height: 1.2;
+      background: linear-gradient(135deg,#fff 0%,#a0b4c0 100%);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+    .ciu-section-header p {
+      font-size: 16px;
+      color: #a0b4c0;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Layout */
+    .ciu-content-wrapper {
+      display: flex;
+      gap: 60px;
+      align-items: flex-start;
+      position: relative;
+      flex-wrap: wrap;
+    }
+    
+    .content-header-wrapper {
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+    /* Sticky column */
+    .ciu-sticky-visual {
+      flex: 0 0 45%;
+      position: sticky;
+      top: 120px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      min-width: 300px;
+    }
+
+    .ciu-parallax-wrapper {
+      width: 100%;
+      max-width: 420px;
+      height: 520px;
+    }
+
+    .ciu-shield-card-display {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .ciu-display-card {
+      position: absolute;
+      inset: 0;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 24px;
+      padding: 32px 24px;
+      opacity: 0;
+      transform: scale(0.9) translateY(20px);
+      transition: opacity .6s ease, transform .6s ease;
+      box-shadow: 0 20px 40px rgba(0,0,0,.3);
+      color: #fff;
+    }
+    .ciu-display-card.ciu-active {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+      background: rgba(255,255,255,.06);
+      border-color: rgba(255,107,26,.3);
+      box-shadow: 0 20px 40px rgba(0,0,0,.3),0 0 60px rgba(255,107,26,.1);
+      z-index: 1;
+    }
+    
+    .ciu-display-card img {
+        width: 100%;
+        margin: auto;
+        filter: drop-shadow(1px 1px 3px #fff);
+    }
+
+    .ciu-card-number {
+      font-size:56px;
+      font-weight:900;
+      opacity:.35;
+      color:#ff6b1a;
+    }
+    
+    .ciu-card-title {
+        color: #fff;
+    }
+    
+    .ciu-card-description {
+        opacity: .75;
+    }
+
+    /* Slider Content */
+    .ciu-tiers-content {
+      flex: 1;
+      min-width: 280px;
+      max-width: 50%;
+      position: relative;
+      overflow: hidden;
+    }
+    .ciu-slider-track {
+      display: flex;
+      transition: transform .6s ease;
+    }
+    .ciu-tier-section {
+      flex: 0 0 100%;
+      padding: 40px;
+      opacity: 0.5;
+      transition: opacity .4s ease;
+    }
+    .ciu-tier-section.ciu-active {
+      opacity: 1;
+    }
+
+    .ciu-tier-number {
+      font-size: 64px;
+      font-weight: 900;
+      opacity: .5;
+      color: #ff6b1a;
+      margin-bottom: 10px;
+    }
+    .ciu-tier-title {
+      font-size: 28px;
+      font-weight: 800;
+      margin: 0 0 12px;
+      color: #fff;
+    }
+    .ciu-tier-description {
+      font-size: 16px;
+      color: #a0b4c0;
+      margin: 0 0 20px;
+    }
+    .ciu-tier-features {
+      list-style:none;
+      margin:0;
+      padding:0;
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:12px;
+    }
+    .ciu-tier-features li {
+      padding:10px 12px 10px 32px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:12px;
+      color:#c8d4dc;
+      font-size:14px;
+      position:relative;
+    }
+    .ciu-tier-features li::before {
+      content:"✓";
+      position:absolute;
+      left:12px;
+      top:50%;
+      transform:translateY(-50%);
+      color:#ff6b1a;
+      font-weight:800;
+    }
+
+    /* Slider buttons */
+    .ciu-slider-nav {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+      gap: 12px;
+    }
+    .ciu-slider-btn {
+      background: rgba(255,255,255,0.1);
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background .3s;
+    }
+    .ciu-slider-btn:hover {
+      background: rgba(255,107,26,.5);
+    }
+
+    /* Responsiveness */
+    @media(max-width: 1023px) {
+      .ciu-section-header {margin-bottom: 0;}
+      .ciu-sticky-visual {display: none;}
+      .ciu-tiers-content {max-width: 100%; order: 1;}
+      .ciu-tier-section {padding: 0;}
+    }
+    @media(max-width: 768px) {
+      .ciu-content-wrapper {flex-direction: column; gap: 40px;}
+      .ciu-sticky-visual {position: relative; top: 0; order: 2;}
+      .ciu-tier-features {grid-template-columns: 1fr;}
+      section ul.ciu-tier-features {padding: 0 10px;}
+    }
+    @media(max-width: 520px) {
+        .ciu-container {padding: 0;}
+    }
+  </style>
+
+  <section class="ciu-shield-section">
+    <div class="ciu-container">
+      <div class="ciu-section-header">
+        <h1>A 3-Tiered Shield for Your Business</h1>
+        <p>CIU Networks takes a layered approach to IT management, covering devices, users, and operations.</p>
+      </div>
+
+      <div class="ciu-content-wrapper">
+        <!-- LEFT: Sticky Cards -->
+        <div class="ciu-sticky-visual">
+          <div class="ciu-parallax-wrapper">
+            <div class="ciu-shield-card-display">
+              <div class="ciu-display-card ciu-active" data-tier="1">
+                <!--<div class="content-header-wrapper">-->
+                <!--<h3 class="ciu-card-title">End Point Security</h3>-->
+                <!--<span class="ciu-card-number">01</span>-->
+                <!--</div>-->
+                <!--<p class="ciu-card-description">Comprehensive protection for every device.</p>-->
+                <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Gear.png">
+              </div>
+              <div class="ciu-display-card" data-tier="2">
+                <!--<div class="content-header-wrapper">-->
+                <!--<h3 class="ciu-card-title">End User Security</h3>-->
+                <!--<span class="ciu-card-number">02</span>-->
+                <!--</div>-->
+                <!--<p class="ciu-card-description">Empowering your team with secure access.</p>-->
+                <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Shield.png">
+              </div>
+              <div class="ciu-display-card" data-tier="3">
+                <!--<div class="content-header-wrapper">-->
+                <!--<h3 class="ciu-card-title">Operational Support</h3>-->
+                <!--<span class="ciu-card-number">03</span>-->
+                <!--</div>-->
+                <!--<p class="ciu-card-description">Strategic IT management and monitoring.</p>-->
+                <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Support.png">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Slider -->
+        <div class="ciu-tiers-content">
+          <div class="ciu-slider-track">
+            <section class="ciu-tier-section ciu-active" data-tier="1">
+              <div class="ciu-tier-number">01</div>
+              <h2 class="ciu-tier-title">End Point Security</h2>
+              <p class="ciu-tier-description">Protection for every device in your network, secured, monitored, and optimized 24/7.</p>
+              <ul class="ciu-tier-features">
+                <li>24/7 Remote Management</li>
+                <li>Advanced Asset Management</li>
+                <li>Microsoft &amp; 3rd Party Patching</li>
+                <li>Enterprise Antivirus Protection</li>
+                <li>EDR & MDR Solutions</li>
+                <li>Security Operations Center (SOC)</li>
+                <li>Ransomware Protection</li>
+                <li>Managed DNS Security</li>
+              </ul>
+            </section>
+            <section class="ciu-tier-section" data-tier="2">
+              <div class="ciu-tier-number">02</div>
+              <h2 class="ciu-tier-title">End User Security</h2>
+              <p class="ciu-tier-description">Empowering your team with secure access and comprehensive training.</p>
+              <ul class="ciu-tier-features">
+                <li>Email Phishing Protection</li>
+                <li>Security Awareness Training</li>
+                <li>SaaS Application Security</li>
+                <li>Cloud Backup &amp; Recovery</li>
+                <li>Dark Web ID Monitoring</li>
+                <li>Mobile Device Management</li>
+                <li>Multi-Factor Authentication</li>
+                <li>Unlimited End User Support</li>
+              </ul>
+            </section>
+            <section class="ciu-tier-section" data-tier="3">
+              <div class="ciu-tier-number">03</div>
+              <h2 class="ciu-tier-title">Operational Support</h2>
+              <p class="ciu-tier-description">Strategic IT management and proactive monitoring to keep your business efficient.</p>
+              <ul class="ciu-tier-features">
+                <li>Advanced Ticketing System</li>
+                <li>Complete Asset Management</li>
+                <li>IT Documentation</li>
+                <li>Automated Payment Portal</li>
+                <li>Quarterly Business Reviews</li>
+                <li>Dedicated Helpdesk Support</li>
+                <li>Project Management Office</li>
+                <li>vCIO Strategic Consulting</li>
+              </ul>
+            </section>
+          </div>
+          <div class="ciu-slider-nav">
+            <button class="ciu-slider-btn" data-dir="prev">Prev</button>
+            <button class="ciu-slider-btn" data-dir="next">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function(){
+      const sliderTrack = document.querySelector('.ciu-slider-track');
+      const slides = Array.from(document.querySelectorAll('.ciu-tier-section'));
+      const cards = Array.from(document.querySelectorAll('.ciu-display-card'));
+      const prevBtn = document.querySelector('[data-dir="prev"]');
+      const nextBtn = document.querySelector('[data-dir="next"]');
+      let index = 0;
+
+      function updateSlider() {
+        sliderTrack.style.transform = `translateX(-${index * 100}%)`;
+        slides.forEach((s, i) => s.classList.toggle('ciu-active', i === index));
+        const tier = slides[index].getAttribute('data-tier');
+        cards.forEach(c => c.classList.toggle('ciu-active', c.getAttribute('data-tier') === tier));
+      }
+
+      prevBtn.addEventListener('click', () => {
+        index = (index - 1 + slides.length) % slides.length;
+        updateSlider();
+      });
+      nextBtn.addEventListener('click', () => {
+        index = (index + 1) % slides.length;
+        updateSlider();
+      });
+
+      updateSlider();
+    })();
+  </script>
+</div>

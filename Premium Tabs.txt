@@ -1,0 +1,340 @@
+<div class="premium-tabs">
+  <div class="tab-buttons">
+    <button class="tab active">Managed IT Services</button>
+    <button class="tab">Cybersecurity</button>
+    <button class="tab">Cloud Solutions</button>
+    <button class="tab">Disaster Recovery</button>
+    <button class="tab">Modern Workplace</button>
+    <button class="tab">Voice Over IP</button>
+    <button class="tab">Wireless</button>
+    <button class="tab">More Services</button>
+  </div>
+
+  <!-- Managed IT Services -->
+  <div class="tab-content active">
+    <div class="tab-card">
+      <div class="tab-inner">
+        <div class="tab-icon">
+          <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Gear.png" />
+        </div>
+        <div class="tab-text">
+          <h2>Managed IT Services</h2>
+          <p>We’re your dedicated IT partner, keeping your technology running smoothly with CIU Managed IT Services.</p>
+          <p>From network protection to quick troubleshooting, we handle every IT need so you can stay focused on growing your business with reliable, stress-free support.</p>
+          <div class="columns">
+            <div>
+              <h3>Proactive IT Management</h3>
+              <p>CIU takes a proactive approach with 24/7 monitoring, maintenance, and timely updates to keep your systems secure, prevent downtime, and support business growth.</p>
+            </div>
+            <div>
+              <h3>Complete Secure Plans</h3>
+              <p>Our managed IT security platform delivers enterprise-level protection that fits your budget. With no hidden fees, it includes strong tools, monitoring, and tailored solutions to safeguard your business.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cybersecurity -->
+  <div class="tab-content">
+    <div class="tab-card">
+      <div class="tab-inner">
+        <div class="tab-icon">
+          <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Shield.png" />
+        </div>
+        <div class="tab-text">
+          <h2>Cybersecurity</h2>
+          <p>We’re your digital guardians, protecting your data, networks, and peace of mind from modern threats.</p>
+          <p>Our team shields your systems from hackers, malware, and cyber risks so you can grow your business with confidence.</p>
+          <div class="columns">
+            <div>
+              <h3>Ransomware Detection</h3>
+              <p>Advanced tools stop ransomware instantly by isolating infected devices before they spread.</p>
+            </div>
+            <div>
+              <h3>Managed DNS</h3>
+              <p>Today’s businesses need secure, private, and manageable control of internet traffic. Our solutions protect infrastructure and users while keeping visibility in your hands.</p>
+            </div>
+            <div>
+              <h3>Pen Testing</h3>
+              <p>Penetration testing and advanced security detect risks early, while our compliance support makes meeting requirements simple and stress-free.</p>
+            </div>
+            <div>
+              <h3>SEIM</h3>
+              <p>SIEM is your nonstop network watchdog, analyzing security data in real time to block threats, prevent breaches, and keep compliance on track.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cloud Solutions -->
+  <div class="tab-content">
+    <div class="tab-card">
+      <div class="tab-inner">
+        <div class="tab-icon">
+          <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Cloud.png" />
+        </div>
+        <div class="tab-text">
+          <h2>Cloud Solutions</h2>
+          <p>Your files, apps, and data are stored securely in one virtual hub, accessible anytime, anywhere. We make cloud migration seamless, giving you flexibility, real-time collaboration, and a scalable workspace that grows with your business.</p>
+          <div class="columns">
+            <div>
+              <h3>Public Cloud</h3>
+              <p>We harness platforms like Microsoft and Google Cloud to deliver flexibility, scalability, and reliability. From streamlining operations to improving collaboration, we help you unlock the full potential of the cloud while keeping your systems secure.</p>
+            </div>
+            <div>
+              <h3>Private Cloud</h3>
+              <p>For businesses needing more control, CIU provides custom Private Cloud solutions with Synology and HPE. Built around your needs, they offer stronger security, full data ownership, and scalable performance. It’s your data, your cloud.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Disaster Recovery -->
+  <div class="tab-content">
+    <div class="tab-card">
+      <div class="tab-inner">
+        <div class="tab-icon">
+          <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Server.png" />
+        </div>
+        <div class="tab-text">
+          <h2>Disaster Recovery</h2>
+          <p>Disaster Recovery and Business Continuity act as your safety net and action plan. From cyberattacks to natural disasters, we restore systems quickly while keeping your business running.</p>
+          <p>We get you back on track fast and build a strategy that keeps operations moving without interruption, giving you peace of mind and confidence to move forward.</p>
+          <div class="columns">
+            <div>
+              <h3>Backup Services</h3>
+              <p>Our backup services protect servers, workstations, and cloud data. With secure, reliable backups, your critical information is always safe and ready to restore.</p>
+            </div>
+            <div>
+              <h3>Business Continuity</h3>
+              <p>Business Continuity ensures your operations never stop. With real-time replication to the cloud, your servers stay accessible even during emergencies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modern Workplace -->
+  <div class="tab-content">
+    <div class="tab-card">
+      <div class="tab-inner">
+        <div class="tab-icon">
+          <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Devices.png" />
+        </div>
+        <div class="tab-text">
+          <h2>Modern Workplace</h2>
+          <p>Imagine a workspace that goes wherever you do. That’s the benefit of our Modern Workplace and Remote Work Solutions.</p>
+          <p>We create secure, connected environments for effortless work from office, home, or on the go. With advanced tools and reliable access, your team stays efficient and productive.</p>
+          <div class="columns">
+            <div>
+              <h3>Working Remotely</h3>
+              <p>Our Remote Work solutions keep teams connected from any location. With secure access and seamless collaboration tools, operations continue without disruption.</p>
+            </div>
+            <div>
+              <h3>VPN Solutions</h3>
+              <p>Our VPN solutions deliver secure, reliable connections for remote teams and offices. From accessing resources to linking locations, your data stays protected with seamless connectivity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Voice Over IP -->
+  <div class="tab-content">
+    <div class="tab-card">
+      <div class="tab-inner">
+        <div class="tab-icon">
+          <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/services-phone.png" />
+        </div>
+        <div class="tab-text">
+          <h2>Voice Over IP</h2>
+          <p>Make crystal-clear calls over the internet without bulky phone lines. That’s the power of our VoIP Services.</p>
+          <p>Connect with your team and clients from anywhere with just an internet connection. VoIP is flexible, reliable, cost-effective, and built for today’s workflow.</p>
+          <div class="columns">
+            <div>
+              <h3>Simple VoIP Solutions</h3>
+              <p>Our VoIP solutions, powered by Tenet Communications, are designed for small businesses like restaurants, cafés, and service providers. Simple, reliable, and scalable, they keep your operations running smoothly at an affordable cost.</p>
+            </div>
+            <div>
+              <h3>VoIP and Collaboration</h3>
+              <p>For advanced needs, our VoIP systems deliver multi-location integration, call center support, and fully customized setups. Boost productivity, stay connected, and scale with ease.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wireless -->
+  <div class="tab-content">
+    <div class="tab-card">
+      <div class="tab-inner">
+        <div class="tab-icon">
+          <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/services-tower.png" />
+        </div>
+        <div class="tab-text">
+          <h2>Wireless</h2>
+          <p>Access everything you need without cables. That’s the freedom of our Wireless Systems.</p>
+          <p>We deliver fast, reliable wireless connectivity for offices, secure networks, and devices. Stay connected anytime, anywhere with seamless mobility.</p>
+          <div class="columns">
+            <div>
+              <h3>Guest Wireless</h3>
+              <p>Our guest Wi-Fi solutions provide visitors with secure, dependable access while protecting your business network. Clients and guests enjoy smooth, professional connectivity.</p>
+            </div>
+            <div>
+              <h3>Point to Point Wireless</h3>
+              <p>Need coverage where cables can’t reach? Our Point-to-Point wireless solutions connect remote buildings, outdoor spaces, and hard-to-reach areas with speed and reliability.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- More Services -->
+  <div class="tab-content">
+    <div class="tab-card">
+      <div class="tab-inner">
+        <div class="tab-icon">
+          <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-More.png" />
+        </div>
+        <div class="tab-text">
+          <h2>More Services</h2>
+          <p>At CIU Networks, we raise IT standards. Need a vCIO to guide strategy? Done. Concerned about security? Our penetration testing and monitoring stop threats before they cause harm.</p>
+          <p>IT compliance made simple. We help you meet every requirement so you can focus on growth while we keep your technology secure and stress-free.</p>
+          <div class="columns">
+            <div>
+              <h3>Strategic Consulting</h3>
+              <p>IT done right means more than fixing computers. We provide planning, budgeting, and strategic guidance to keep your business adaptable and ready for the future.</p>
+            </div>
+            <div>
+              <h3>Asset Management</h3>
+              <p>With trusted tools and partners, CIU manages all your IT assets—hardware, software, and licenses. From purchase to retirement, we keep everything organized, updated, and cost-efficient.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+/* Premium Tabs */
+.premium-tabs {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Tab Buttons */
+.tab-buttons {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  background: rgba(3, 25, 32, 0.9);
+  border-radius: 16px;
+  margin-bottom: 20px;
+  scrollbar-width: none;
+  justify-content: center;
+}
+.tab-buttons::-webkit-scrollbar { display: none; }
+.tab {
+  flex: 0 0 auto;
+  padding: 14px 20px;
+  text-align: center;
+  border: none;
+  background: transparent;
+  color: rgba(255,255,255,0.6);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+.tab:hover {
+  color: #FF6005;
+  text-shadow: 0 0 8px rgba(255,96,5,0.5);
+}
+.tab.active {
+  color: #fff;
+  background: linear-gradient(135deg, rgba(255,96,5,0.9), rgba(217,79,4,0.85));
+  font-weight: 700;
+}
+
+/* Tab Content */
+.tab-content {
+  display: none;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.tab-content.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Glassy Tab Card */
+.tab-card {
+  background: #052A35;
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 8px 35px rgba(0,0,0,0.6),
+              inset 0 0 45px rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  position: relative;
+  overflow: hidden;
+}
+.tab-inner {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+.tab-icon { flex-shrink: 0; width: 60px; }
+.tab-icon img { max-width: 60px; height: auto; }
+.tab-text h2 { color: #fff; font-size: 36px; margin-bottom: 12px; }
+.tab-text p { color: rgba(220,220,220,0.85); line-height: 1.7; }
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 22px;
+  margin-top: 24px;
+}
+.columns h3 { color: #FF6005; margin-bottom: 8px; font-size: 22px; }
+.columns p { color: rgba(200,200,200,0.8); }
+
+/* Responsive */
+@media (max-width: 992px) {
+  .tab-inner { flex-direction: column; text-align: center; }
+  .tab-icon { margin: 0 auto 12px; }
+  .columns { grid-template-columns: 1fr; }
+}
+@media (max-width: 576px) {
+  .tab { padding: 12px 16px; font-size: 14px; }
+  .tab-text p { font-size: 14px; }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const tabs = document.querySelectorAll(".tab");
+  const contents = document.querySelectorAll(".tab-content");
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => {
+      tabs.forEach(t => t.classList.remove("active"));
+      contents.forEach(c => c.classList.remove("active"));
+
+      tab.classList.add("active");
+      contents[index].classList.add("active");
+    });
+  });
+});
+</script>

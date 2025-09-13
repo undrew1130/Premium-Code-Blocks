@@ -1,0 +1,658 @@
+<!-- HTML for WordPress Block -->
+<section class="shield-section">
+    <div class="container">
+        <div class="tiers-wrapper">
+            <div class="tiers-grid">
+                <!-- Tier 1: End Point Security -->
+                <div class="tier-card">
+                    <span class="tier-number">01</span>
+                    <div class="tier-icon">
+                        <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Gear.png" alt="End Point Security">
+                    </div>
+                    <h3 class="tier-title">End Point Security</h3>
+                    <p class="tier-description">
+                        Comprehensive protection for every device in your network, from workstations to servers.
+                    </p>
+                    <ul class="tier-features">
+                        <li>24/7 Remote Management</li>
+                        <li>Advanced Asset Management</li>
+                        <li>Microsoft & 3rd Party Patching</li>
+                        <li>Enterprise Antivirus Protection</li>
+                        <li>EDR & MDR Solutions</li>
+                        <li>Security Operations Center (SOC)</li>
+                        <li>Ransomware Protection</li>
+                        <li>Managed DNS Security</li>
+                    </ul>
+                </div>
+
+                <!-- Tier 2: End User Security -->
+                <div class="tier-card">
+                    <span class="tier-number">02</span>
+                    <div class="tier-icon">
+                        <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Shield.png" alt="End User Security">
+                    </div>
+                    <h3 class="tier-title">End User Security</h3>
+                    <p class="tier-description">
+                        Empowering your team with secure access and comprehensive training to prevent breaches.
+                    </p>
+                    <ul class="tier-features">
+                        <li>Email Phishing & Spam Protection</li>
+                        <li>Security Awareness Training</li>
+                        <li>SaaS Application Security</li>
+                        <li>Cloud Data Backup & Recovery</li>
+                        <li>Dark Web ID Monitoring</li>
+                        <li>Mobile Device Management</li>
+                        <li>Multi-Factor Authentication</li>
+                        <li>Unlimited End User Support</li>
+                    </ul>
+                </div>
+
+                <!-- Tier 3: Operational Support -->
+                <div class="tier-card">
+                    <span class="tier-number">03</span>
+                    <div class="tier-icon">
+                        <img src="https://adarmory-sample1.tempurl.host/wp-content/uploads/2025/08/CIU-Support.png" alt="Operational Support">
+                    </div>
+                    <h3 class="tier-title">Operational Support</h3>
+                    <p class="tier-description">
+                        Strategic IT management and proactive monitoring to keep your business running at peak efficiency.
+                    </p>
+                    <ul class="tier-features">
+                        <li>Advanced Ticketing System</li>
+                        <li>Complete Asset Management</li>
+                        <li>IT Documentation & Runbooks</li>
+                        <li>Automated Payment Portal</li>
+                        <li>Quarterly Business Reviews</li>
+                        <li>Dedicated Helpdesk Support</li>
+                        <li>Project Management Office</li>
+                        <li>vCIO Strategic Consulting</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Mobile Carousel Navigation -->
+            <div class="carousel-nav">
+                <button class="carousel-prev" aria-label="Previous">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="carousel-dots">
+                    <button class="carousel-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                    <button class="carousel-dot" data-slide="1" aria-label="Go to slide 2"></button>
+                    <button class="carousel-dot" data-slide="2" aria-label="Go to slide 3"></button>
+                </div>
+                <button class="carousel-next" aria-label="Next">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Interactive Shield Visual -->
+        <div class="shield-visual">
+            <div class="shield-container">
+                <!-- Geometric Shield Shape -->
+                <svg class="shield-svg" viewBox="0 0 300 350" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Outer Shield -->
+                    <path class="shield-layer shield-outer" d="M150 30 L250 80 L250 200 Q250 280 150 320 Q50 280 50 200 L50 80 Z" />
+                    <!-- Middle Shield -->
+                    <path class="shield-layer shield-middle" d="M150 60 L220 95 L220 190 Q220 250 150 280 Q80 250 80 190 L80 95 Z" />
+                    <!-- Inner Shield -->
+                    <path class="shield-layer shield-inner" d="M150 90 L190 110 L190 180 Q190 220 150 240 Q110 220 110 180 L110 110 Z" />
+                    <!-- Center Lock Icon -->
+                    <g class="shield-lock" transform="translate(150, 160)">
+                        <rect x="-20" y="-10" width="40" height="30" rx="4" fill="#ff6b1a"/>
+                        <path d="M-12 -10 L-12 -20 Q-12 -32 0 -32 Q12 -32 12 -20 L12 -10" stroke="#ff6b1a" stroke-width="4" fill="none"/>
+                        <circle cx="0" cy="5" r="4" fill="#0a2332"/>
+                    </g>
+                </svg>
+                
+                <!-- Animated Particles -->
+                <div class="shield-particles">
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- JavaScript for Carousel -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const tiersGrid = document.querySelector('.tiers-grid');
+    const cards = document.querySelectorAll('.tier-card');
+    const prevBtn = document.querySelector('.carousel-prev');
+    const nextBtn = document.querySelector('.carousel-next');
+    const dots = document.querySelectorAll('.carousel-dot');
+    let currentSlide = 0;
+
+    function updateCarousel() {
+        if (window.innerWidth <= 768) {
+            tiersGrid.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+            
+            prevBtn.disabled = currentSlide === 0;
+            nextBtn.disabled = currentSlide === cards.length - 1;
+        }
+    }
+
+    function goToSlide(slideIndex) {
+        currentSlide = slideIndex;
+        updateCarousel();
+    }
+
+    prevBtn?.addEventListener('click', () => {
+        if (currentSlide > 0) {
+            goToSlide(currentSlide - 1);
+        }
+    });
+
+    nextBtn?.addEventListener('click', () => {
+        if (currentSlide < cards.length - 1) {
+            goToSlide(currentSlide + 1);
+        }
+    });
+
+    dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+            goToSlide(index);
+        });
+    });
+
+    // Touch/Swipe support
+    let touchStartX = 0;
+    let touchEndX = 0;
+
+    tiersGrid?.addEventListener('touchstart', e => {
+        touchStartX = e.changedTouches[0].screenX;
+    });
+
+    tiersGrid?.addEventListener('touchend', e => {
+        touchEndX = e.changedTouches[0].screenX;
+        handleSwipe();
+    });
+
+    function handleSwipe() {
+        if (window.innerWidth <= 768) {
+            if (touchEndX < touchStartX - 50 && currentSlide < cards.length - 1) {
+                goToSlide(currentSlide + 1);
+            }
+            if (touchEndX > touchStartX + 50 && currentSlide > 0) {
+                goToSlide(currentSlide - 1);
+            }
+        }
+    }
+
+    window.addEventListener('resize', () => {
+        updateCarousel();
+    });
+
+    updateCarousel();
+});
+</script>
+
+<!-- CSS for WordPress Customizer -->
+<style>
+/* Main Section */
+.shield-section {
+    position: relative;
+    /*background: linear-gradient(135deg, #0a2332 0%, #0f3a4d 100%);*/
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+/*.shield-section::before {*/
+/*    content: '';*/
+/*    position: absolute;*/
+/*    top: 0;*/
+/*    left: -50%;*/
+/*    width: 200%;*/
+/*    height: 100%;*/
+/*    background: */
+/*        radial-gradient(circle at 20% 50%, rgba(255, 107, 26, 0.08) 0%, transparent 50%),*/
+/*        radial-gradient(circle at 80% 80%, rgba(255, 107, 26, 0.05) 0%, transparent 50%);*/
+/*    animation: float 20s ease-in-out infinite;*/
+/*}*/
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(1deg); }
+}
+
+.shield-section .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Tiers Wrapper */
+.tiers-wrapper {
+    position: relative;
+    margin-bottom: 80px;
+}
+
+/* Tiers Grid */
+.tiers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.tier-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 48px 32px;
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: fadeInUp 0.8s ease-out backwards;
+}
+
+.tier-card:nth-child(1) { animation-delay: 0.1s; }
+.tier-card:nth-child(2) { animation-delay: 0.2s; }
+.tier-card:nth-child(3) { animation-delay: 0.3s; }
+
+.tier-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ff6b1a 0%, #ff8c4a 100%);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.tier-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 107, 26, 0.3);
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.3),
+        0 0 60px rgba(255, 107, 26, 0.1);
+}
+
+.tier-card:hover::before {
+    transform: scaleX(1);
+}
+
+.tier-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 24px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tier-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 0 20px rgba(255, 107, 26, 0.3));
+    transition: transform 0.3s ease;
+}
+
+.tier-card:hover .tier-icon img {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 30px rgba(255, 107, 26, 0.5));
+}
+
+.tier-number {
+    position: absolute;
+    top: 0;
+    right: 20px;
+    font-size: 72px;
+    font-weight: 900;
+    opacity: 0.15;
+    color: #ff6b1a;
+    line-height: 1;
+    z-index: 0;
+}
+
+.tier-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #ffffff;
+    position: relative;
+    z-index: 1;
+}
+
+.tier-description {
+    font-size: 16px;
+    color: #a0b4c0;
+    line-height: 1.6;
+    margin-bottom: 32px;
+    position: relative;
+    z-index: 1;
+}
+
+.tier-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tier-features li {
+    padding: 12px 0;
+    padding-left: 32px;
+    position: relative;
+    color: #c8d4dc;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.tier-features li:hover {
+    color: #ffffff;
+}
+
+.tier-features li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    background: rgba(255, 107, 26, 0.2);
+    border: 2px solid #ff6b1a;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.tier-features li:hover::before {
+    background: #ff6b1a;
+    box-shadow: 0 0 20px rgba(255, 107, 26, 0.5);
+}
+
+/* Carousel Navigation - Hidden on Desktop */
+.carousel-nav {
+    display: none;
+}
+
+/* Shield Visual */
+.shield-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    position: relative;
+    height: 400px;
+}
+
+.shield-container {
+    position: relative;
+    width: 300px;
+    height: 350px;
+}
+
+.shield-svg {
+    width: 100%;
+    height: 100%;
+}
+
+.shield-layer {
+    fill: none;
+    stroke: #ff6b1a;
+    stroke-width: 2;
+    opacity: 0.6;
+    animation: shieldPulse 3s ease-in-out infinite;
+}
+
+.shield-outer {
+    animation-delay: 0s;
+    stroke: #ff6b1a;
+}
+
+.shield-middle {
+    animation-delay: 0.5s;
+    stroke: #ff8c4a;
+}
+
+.shield-inner {
+    animation-delay: 1s;
+    stroke: #ffa66d;
+}
+
+.shield-lock {
+    animation: lockGlow 2s ease-in-out infinite;
+}
+
+@keyframes shieldPulse {
+    0%, 100% {
+        stroke-width: 2;
+        opacity: 0.6;
+    }
+    50% {
+        stroke-width: 3;
+        opacity: 1;
+    }
+}
+
+@keyframes lockGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 10px rgba(255, 107, 26, 0.5));
+    }
+    50% {
+        filter: drop-shadow(0 0 25px rgba(255, 107, 26, 0.8));
+    }
+}
+
+/* Animated Particles */
+.shield-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #ff6b1a;
+    border-radius: 50%;
+    opacity: 0;
+    animation: particleFloat 8s infinite;
+}
+
+.particle:nth-child(1) { 
+    left: 20%; 
+    animation-delay: 0s; 
+}
+.particle:nth-child(2) { 
+    left: 40%; 
+    animation-delay: 1.3s; 
+}
+.particle:nth-child(3) { 
+    left: 60%; 
+    animation-delay: 2.6s; 
+}
+.particle:nth-child(4) { 
+    left: 80%; 
+    animation-delay: 4s; 
+}
+.particle:nth-child(5) { 
+    left: 30%; 
+    animation-delay: 5.3s; 
+}
+.particle:nth-child(6) { 
+    left: 70%; 
+    animation-delay: 6.6s; 
+}
+
+@keyframes particleFloat {
+    0% {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Carousel Styles */
+@media (max-width: 768px) {
+    .shield-section {
+        padding: 60px 0;
+    }
+
+    .shield-section .container {
+        padding: 0 20px;
+    }
+
+    .tiers-wrapper {
+        overflow: hidden;
+        position: relative;
+        margin-bottom: 60px;
+    }
+
+    .tiers-grid {
+        display: flex;
+        transition: transform 0.3s ease;
+        gap: 0;
+    }
+
+    .tier-card {
+        min-width: 100%;
+        margin: 0 10px;
+        animation: none;
+    }
+
+    .tier-card:hover {
+        transform: none;
+    }
+
+    .tier-number {
+        font-size: 56px;
+        right: 16px;
+        top: 12px;
+    }
+
+    /* Show Carousel Navigation */
+    .carousel-nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .carousel-prev,
+    .carousel-next {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        color: #ffffff;
+    }
+
+    .carousel-prev:hover:not(:disabled),
+    .carousel-next:hover:not(:disabled) {
+        background: rgba(255, 107, 26, 0.2);
+        border-color: #ff6b1a;
+    }
+
+    .carousel-prev:disabled,
+    .carousel-next:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+    }
+
+    .carousel-dots {
+        display: flex;
+        gap: 12px;
+    }
+
+    .carousel-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.3);
+        border: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .carousel-dot.active {
+        background: #ff6b1a;
+        width: 30px;
+        border-radius: 5px;
+    }
+
+    .shield-visual {
+        height: 300px;
+        margin-top: 60px;
+    }
+
+    .shield-container {
+        width: 200px;
+        height: 250px;
+    }
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .tiers-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .tier-card {
+        padding: 36px 24px;
+    }
+
+    .tier-title {
+        font-size: 24px;
+    }
+
+    .tier-description {
+        font-size: 14px;
+    }
+
+    .tier-features li {
+        font-size: 14px;
+    }
+}
+</style>
